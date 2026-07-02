@@ -43,6 +43,7 @@ Das Spiel besteht aus den folgenden drei Hauptdateien:
 1. Lade die Dateien `index.html`, `style.css` und `script.js` herunter und speichere sie zusammen in **einem** gemeinsamen Ordner[cite: 3].
 2. Mache einen Doppelklick auf die `index.html`, um das Spiel direkt in deinem Lieblings-Webbrowser zu öffnen[cite: 3].
 3. *Entwickler-Tipp (Cheat):* Wenn du die Entwicklerkonsole deines Browsers öffnest (`F12` oder `Rechtsklick -> Untersuchen -> Konsole`), kannst du den generierten Geheimcode direkt sehen, um das Spiel zu testen[cite: 2]!
+Der link zum Github: https://clement1234514.me/Supercode/
 
 ---
 
